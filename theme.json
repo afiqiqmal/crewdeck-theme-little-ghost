@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "name": "Little Ghost",
+  "author": "afiqiqmal",
+  "licence": "MIT",
+  "description": "A small ghost who would rather help than haunt, with will-o'-the-wisps as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 0.93,
+    "x": 0,
+    "y": 0
+  },
+  "helperView": {
+    "zoom": 0.93,
+    "x": 0,
+    "y": 0
+  },
+  "sounds": {
+    "needs_approval": "ask.wav",
+    "your_turn": "done.wav",
+    "failed": "oh-no.wav"
+  },
+  "once": [
+    "Faint"
+  ],
+  "animations": {
+    "idle": [
+      "Sit",
+      "Vanish",
+      "Look",
+      "Yawn",
+      "Whistle"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Vanish"
+    ],
+    "running_tool": [
+      "Poltergeist",
+      "Type",
+      "Sweep",
+      "Through",
+      "Frenzy",
+      "Juggle",
+      "Stir"
+    ],
+    "waiting_subagent": [
+      "Chained",
+      "Watch",
+      "Mug",
+      "Whistle",
+      "Tap"
+    ],
+    "needs_approval": [
+      "Boo",
+      "Wave",
+      "Knock",
+      "Sign",
+      "Bell"
+    ],
+    "your_turn": [
+      "Treat",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "Whirl"
+    ],
+    "failed": [
+      "Mouse",
+      "Fade",
+      "Rain",
+      "Dizzy",
+      "Sulk"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare",
+      "Fade"
+    ],
+    "ended": [
+      "Rest",
+      "Nightcap",
+      "Sleep"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "Type",
+      "Poltergeist",
+      "Peck",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Sweep"
+    ],
+    "searching": [
+      "Lantern",
+      "Through",
+      "Magnify",
+      "Look"
+    ],
+    "completed": [
+      "Whirl",
+      "AllDone",
+      "Tada",
+      "Cheer",
+      "Treat"
+    ],
+    "stopped": [
+      "Rest",
+      "Nightcap",
+      "Sleep"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Sit",
+      "Vanish",
+      "Look",
+      "Yawn",
+      "Whistle"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Vanish"
+    ],
+    "running_tool": [
+      "Poltergeist",
+      "Type",
+      "Sweep",
+      "Through",
+      "Frenzy",
+      "Juggle",
+      "Stir"
+    ],
+    "waiting_subagent": [
+      "Chained",
+      "Watch",
+      "Mug",
+      "Whistle",
+      "Tap"
+    ],
+    "needs_approval": [
+      "Boo",
+      "Wave",
+      "Knock",
+      "Sign",
+      "Bell"
+    ],
+    "your_turn": [
+      "Treat",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "Whirl"
+    ],
+    "failed": [
+      "Mouse",
+      "Fade",
+      "Rain",
+      "Dizzy",
+      "Sulk"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare",
+      "Fade"
+    ],
+    "ended": [
+      "Rest",
+      "Nightcap",
+      "Sleep"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "Type",
+      "Poltergeist",
+      "Peck",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Sweep"
+    ],
+    "searching": [
+      "Lantern",
+      "Through",
+      "Magnify",
+      "Look"
+    ],
+    "completed": [
+      "Whirl",
+      "AllDone",
+      "Tada",
+      "Cheer",
+      "Treat"
+    ],
+    "stopped": [
+      "Rest",
+      "Nightcap",
+      "Sleep"
+    ]
+  }
+}
